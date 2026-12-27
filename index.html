@@ -1,6 +1,7 @@
 <html>
 
 <head>
+    <title>SmallNumberdle</title>
     <style>
         :root{color-scheme:dark;--bg:#0f1117;--card:#181b24;--tx:#e8eaf0;--mu:#8b93a7;--bd:#2a2f3d;--ac:#9b83ff; box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
         html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -66,7 +67,7 @@
         }
 
         document.getElementById("shareBtn").addEventListener('click', async () => {
-            shareText = "SmallNumberdle 🎲 " + num + "\n" + (document.getElementById('rarity').textContent).substring(8) + "\n\nhttps://rngdle.com";
+            shareText = "SmallNumberdle 🎲 " + num + "\n" + (document.getElementById('rarity').textContent).substring(8) + "\n\nhttps://fitermil.github.io/smallnumberdle/";
             
             try {
                 await navigator.clipboard.writeText(shareText);
