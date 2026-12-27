@@ -66,7 +66,7 @@
         }
 
         document.getElementById("shareBtn").addEventListener('click', async () => {
-            shareText = "SmallNumberdle 🎲 " + num + "\n" + document.getElementById('rarity').textContent + "\n\nhttps://rngdle.com";
+            shareText = "SmallNumberdle 🎲 " + num + "\n" + (document.getElementById('rarity').textContent).substring(8) + "\n\nhttps://rngdle.com";
             
             try {
                 await navigator.clipboard.writeText(shareText);
